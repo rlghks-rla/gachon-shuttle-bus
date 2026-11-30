@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parents[1]
 COMPARISONS = ('baseline', 'recommended', 'capacity', 'shortest')
 T_CRITICAL_DF_29 = 2.045229642
 
@@ -20,7 +20,7 @@ def write_csv(path, header, rows):
         writer.writerows(rows)
 
 def main():
-    out = HERE / '결과'
+    out = ROOT / 'results' / 'supporting'
     out.mkdir(exist_ok=True)
     engine = (ROOT / 'recalculate.cjs').read_text(encoding='utf-8')
     prefix, marker, _ = engine.partition('function run(kind,headway,small,history=false){')
@@ -49,7 +49,7 @@ def main():
                '2분·6대 조합(분)','평균 차이 95% 하한(분)','평균 차이 95% 상한(분)'], summary)
 
     route_file = out / 'OSM_경로.json'
-    subprocess.run([sys.executable, str(HERE / 'compare_osm.py'), str(HERE / 'campus.osm'),
+    subprocess.run([sys.executable, str(HERE / 'compare_osm.py'), str(ROOT / 'data' / 'campus.osm'),
                     str(ROOT / 'report-v2-work' / 'results.json'), str(route_file)], check=True)
     route = json.loads(route_file.read_text(encoding='utf-8'))
     write_csv(out / '표4_OSM_구간비교.csv',

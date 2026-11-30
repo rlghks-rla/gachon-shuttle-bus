@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const code=fs.readFileSync(__dirname+'/operations.js','utf8');
+const code=fs.readFileSync(__dirname+'/../src/operations.js','utf8');
 const loader=code.slice(code.indexOf('loadGTFS=async function'),code.indexOf("\ndocument.getElementById('loadGtfs').onclick=loadGTFS"));
 const service={trips:[{trip_id:'BUS01_DOWN'}],stop_times:[{trip_id:'BUS01_DOWN',stop_id:'S04',arrival_time:'12:00',departure_time:'12:00',stop_sequence:'1'}]};
 const elements=new Map(),element=id=>{if(!elements.has(id))elements.set(id,{files:[],value:'',textContent:''});return elements.get(id)};

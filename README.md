@@ -22,14 +22,16 @@
 Python 3.10 이상과 Node.js 18 이상이 필요합니다. 저장소 루트에서 실행합니다.
 
 ```sh
-python3 reproduce.py
-python3 보조_분석/replay.py
+python3 scripts/reproduce.py
+python3 scripts/supporting/replay.py
 ```
 
-첫 번째 명령은 현황, 두 시나리오 및 41개 배차 조합을 `report-v2-work/results.json`에 저장합니다. 두 번째는 OpenStreetMap 경로 비교와 점심 도착 시각 반복 실험을 다시 계산합니다. 기존 계산 결과는 [확인한_결과](확인한_결과)에 있습니다.
+첫 번째 명령은 현황, 두 시나리오 및 41개 배차 조합을 `report-v2-work/results.json`에 저장합니다. 두 번째는 OpenStreetMap 경로 비교와 점심 도착 시각 반복 실험을 다시 계산합니다. 기존 계산 결과는 [results](results)에 있습니다.
 
 ## 코드와 데이터
 
-- [편집용 원본 코드](편집용_원본코드)에는 시뮬레이션 엔진과 대시보드 소스가 있습니다.
-- [입력자료](입력자료)에는 GTFS, 차량 정보, 도로망, 합성 수요가 있습니다.
+- [편집용 원본 코드](src)에는 시뮬레이션 엔진과 대시보드 소스가 있습니다.
+- [gtfs](gtfs)에는 운행 시간표가, [data](data)에는 차량 정보, 도로망, 합성 수요가 있습니다.
 - 캠퍼스 지도 배경은 OpenStreetMap 벡터 자료를 사용합니다. 버스 운행과 지표는 QGIS 운행 선형과 입력자료를 바탕으로 계산합니다. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+보고서 그림은 [report/figures](report/figures)에 있습니다. 기존 제출본, 초안, QGIS 프로젝트 및 백업은 로컬의 `archive/`에 원래 구조대로 보관합니다.

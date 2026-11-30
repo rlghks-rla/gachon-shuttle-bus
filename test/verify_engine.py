@@ -1,12 +1,12 @@
 from pathlib import Path
 import json,re
 root=Path(__file__).resolve().parent
-s=next(root.parent.glob('*?/moodang_simulation_final.html')).read_text();inner=json.JSONDecoder().raw_decode(s[s.index('const SOURCE=')+13:])[0]
+s=(root.parent/'docs'/'index.html').read_text();inner=json.JSONDecoder().raw_decode(s[s.index('const SOURCE=')+13:])[0]
 lines=inner.splitlines();names=['formatTime','timeToMin','roadDistanceMeters','buildRoute','locateOnSegment','getVehicleId','buildTripDefs','dirKey','canonicalVehicle','vehicleCapacity','queueMetrics','passengersAt','stopPosition','locateTrip']
 chunks=[l for l in lines if any(l.startswith('const '+n+'=') or l.startswith('const '+n+' =') for n in ['ROAD_DATA','DEFAULT_STOPS','STOP_ROAD','DEFAULT_VEHICLES','DEFAULT_SERVICE'])]
 chunks+=[l for l in lines if any(l.startswith('function '+n+'(') for n in names)]
 a=inner.index('function buildVehicleSchedules(defs,');b=inner.index('\nfunction queueMetrics',a);chunks.append(inner[a:b])
-chunks.append((root/'operation-model.js').read_text())
+chunks.append((root.parent/'src'/'operation-model.js').read_text())
 chunks.append('''
 const assert=require('node:assert/strict');
 const document={getElementById:id=>({value:id==='end'?'18:30':'08:20'})};
@@ -25,5 +25,5 @@ const repeat=buildVehicleSchedules(defs,route,model);assert.deepEqual(queueMetri
 console.log(JSON.stringify({trips:schedules.length,boarded:full.n,waiting:full.waiting,avg:full.avg,max:full.max,uniqueMissed:schedules.missed.reduce((n,x)=>n+x.count,0),checked:'capacity, conservation, dwell, continuous interpolation, repeatability, unique denial'}));
 ''')
 chunks.append((root/'operation-tests.js').read_text())
-chunks.insert(0,'const BASELINE_DEMAND='+(root/'baseline-demand.json').read_text()+';')
+chunks.insert(0,'const BASELINE_DEMAND='+(root.parent/'src'/'baseline-demand.json').read_text()+';')
 Path('/tmp/verify-mudang.cjs').write_text('\n'.join(chunks))
