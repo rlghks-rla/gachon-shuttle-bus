@@ -1,0 +1,156 @@
+[
+  {
+    "date": "2026-10-27 00:00:00",
+    "day": "화",
+    "time": "14:00:00",
+    "stop": "반도체대학",
+    "boarded": 18,
+    "alighted": 18,
+    "queue": 20,
+    "wait": 10,
+    "destination": "AI공학관"
+  },
+  {
+    "date": "2026-10-28 00:00:00",
+    "day": "수",
+    "time": "13:00:00",
+    "stop": "AI공학관",
+    "boarded": 18,
+    "alighted": 18,
+    "queue": 13,
+    "wait": 5,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-10-28 00:00:00",
+    "day": "수",
+    "time": "16:20:00",
+    "stop": "AI공학관",
+    "boarded": 18,
+    "alighted": 18,
+    "queue": 8,
+    "wait": 5,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-10-29 00:00:00",
+    "day": "목",
+    "time": "13:00:00",
+    "stop": "AI공학관",
+    "boarded": 18,
+    "alighted": 18,
+    "queue": 10,
+    "wait": 6,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-10-30 00:00:00",
+    "day": "금",
+    "time": "16:00:00",
+    "stop": "AI공학관",
+    "boarded": 12,
+    "alighted": 12,
+    "queue": 0,
+    "wait": 2,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-02 00:00:00",
+    "day": "월",
+    "time": "13:00:00",
+    "stop": "반도체대학",
+    "boarded": 18,
+    "alighted": 18,
+    "queue": 40,
+    "wait": 15,
+    "destination": "AI공학관"
+  },
+  {
+    "date": "2026-11-03 00:00:00",
+    "day": "화",
+    "time": "16:28:00",
+    "stop": "AI공학관",
+    "boarded": 15,
+    "alighted": 15,
+    "queue": 0,
+    "wait": 7,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-04 00:00:00",
+    "day": "수",
+    "time": "16:30:00",
+    "stop": "AI공학관",
+    "boarded": 22,
+    "alighted": 22,
+    "queue": 0,
+    "wait": 0,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-11 00:00:00",
+    "day": "수",
+    "time": "13:44:00",
+    "stop": "반도체대학",
+    "boarded": 22,
+    "alighted": 22,
+    "queue": 38,
+    "wait": 8,
+    "destination": "AI공학관"
+  },
+  {
+    "date": "2026-11-13 00:00:00",
+    "day": "금",
+    "time": "15:24:00",
+    "stop": "AI공학관",
+    "boarded": 6,
+    "alighted": 6,
+    "queue": 0,
+    "wait": 1,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-18 00:00:00",
+    "day": "수",
+    "time": "11:30:00",
+    "stop": "AI공학관",
+    "boarded": 5,
+    "alighted": 5,
+    "queue": 0,
+    "wait": 1,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-18 00:00:00",
+    "day": "수",
+    "time": "13:05:00",
+    "stop": "반도체대학",
+    "boarded": 22,
+    "alighted": 22,
+    "queue": 19,
+    "wait": 0,
+    "destination": "AI공학관"
+  },
+  {
+    "date": "2026-11-19 00:00:00",
+    "day": "목",
+    "time": "17:00:00",
+    "stop": "AI공학관",
+    "boarded": 22,
+    "alighted": 22,
+    "queue": 1,
+    "wait": 2,
+    "destination": "반도체대학"
+  },
+  {
+    "date": "2026-11-19 00:00:00",
+    "day": "목",
+    "time": "17:10:00",
+    "stop": "AI공학관",
+    "boarded": 22,
+    "alighted": 22,
+    "queue": 0,
+    "wait": 0,
+    "destination": "반도체대학"
+  }
+]
