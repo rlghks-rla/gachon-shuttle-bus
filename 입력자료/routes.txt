@@ -1,0 +1,2 @@
+route_id,route_short_name,route_long_name,route_type
+MOODANG_01,무당이,가천대학교 교내 셔틀버스,3

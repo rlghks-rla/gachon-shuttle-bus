@@ -1,0 +1,7 @@
+﻿vehicle_id,initial_stop_id,initial_status,passenger_status,queue_order,total_vehicles,passenger_capacity
+BUS_01,S04,READY,ONBOARD,0,6,22
+BUS_02,S04,WAITING,ONBOARD,1,6,22
+BUS_03,S04,WAITING,ONBOARD,2,6,22
+BUS_04,S04,WAITING,ONBOARD,3,6,22
+BUS_05,S04,WAITING,ONBOARD,4,6,22
+BUS_06,S04,WAITING,ONBOARD,5,6,38
